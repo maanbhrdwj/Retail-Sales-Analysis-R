@@ -1,0 +1,9 @@
+# Ignore temporary RStudio files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
